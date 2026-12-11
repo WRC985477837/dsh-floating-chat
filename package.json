@@ -5,6 +5,10 @@
   "type": "module",
   "main": "./index.js",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/WRC985477837/dsh-floating-chat.git"
+  },
   "keywords": [
     "dsh",
     "dsh-plugin",
